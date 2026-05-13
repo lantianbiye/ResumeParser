@@ -1,0 +1,14 @@
+name: resume-parser
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - PyMuPDF>=1.24.0
+    - Pillow>=10.0.0
+    - openpyxl>=3.1.0
+    - openai>=1.30.0
+    - pytest>=8.0.0
+# 使用国内镜像加速：
+# pip install --index-url https://mirrors.aliyun.com/pypi/simple -r requirements.txt
